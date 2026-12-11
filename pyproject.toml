@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "json-key-paths"
+version = "0.1.0"
+description = "List terminal locations in JSON as JSON Pointers."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+json-key-paths = "json_key_paths:main"
+
+[tool.setuptools]
+py-modules = ["json_key_paths"]
+
+[tool.setuptools.package-dir]
+"" = "src"
